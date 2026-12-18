@@ -25,11 +25,19 @@
 
 1. Open [index.html](./index.html) on GitHub and select **Download raw file**.
 2. Open the downloaded file in your browser.
-3. Tap the orange **Level 1** marker. Match the pairs and solve the final challenge to unlock the next level.
+3. Enter a unique nickname and tap **Start or continue**. Tap the orange **Level 1** marker. Match the pairs and solve the final challenge to unlock the next level.
 
 Use **My level** to return to the first unfinished mission. Green levels are open for replay. On a phone, use the bottom bar to switch between the map, play, experiments, labs, arcade and review. Practice modes stay open at every level.
 
-The artwork, lessons and game logic are in one HTML file. No installation, account, API key or cloud subscription is required. Progress is saved in the current browser when local storage is available. It won't automatically follow you to another device or from the downloaded file to a hosted site.
+### Player profiles
+
+The same username opens the same profile, ignoring capitalisation. Tap your name to switch players. The first time you open this version, you can import your previous browser save. Leave that box unchecked if the old save belongs to someone else.
+
+- **On device** saves in this browser only. Clearing site data erases local saves.
+- **Synced** means completed levels, lab badges, experiment wins, term practice and missed topics have been saved to the configured database. Open the same site with the same nickname to load them. In-progress rounds restart.
+- **Sync paused** means a network or database problem prevented sync. Reopen your profile after connectivity returns to retry.
+
+Anyone who knows a nickname can access and change its progress. Use a game alias, never a password or personal information.
 
 ## Your first challenge
 
@@ -85,4 +93,10 @@ Open [localhost:8000](http://localhost:8000). You can also open `index.html` dir
 
 ## Deploy your own copy
 
-[Import into Vercel](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fprasadpsawantsawant88-ctrl%2FGame-Of-Cloud) as a static site. Use the repository root and the **Other** preset. The game needs no build command or environment variables.
+[Import into Vercel](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fprasadpsawantsawant88-ctrl%2FGame-Of-Cloud) as a project. Use the repository root and the **Other** preset. No build command is required. Without database settings, profiles work locally.
+
+### Optional cross-device saving
+
+Connect an Upstash Redis database to the Vercel project. Set the server-side environment variables `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` or the equivalent `KV_REST_API_URL` and `KV_REST_API_TOKEN`. Redeploy and look for **Synced** under your username. Keep tokens out of HTML and version control.
+
+The optional function in `api/progress.js` stores progress flags in a Redis set for each nickname. Use a dedicated database with usage limits. The endpoint has no identity verification and is intended only for low-stakes play.
