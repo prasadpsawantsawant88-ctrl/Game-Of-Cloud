@@ -13,7 +13,7 @@
   <a href="https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fprasadpsawantsawant88-ctrl%2FGame-Of-Cloud">Deploy on Vercel</a>
 </p>
 
-![Sky Islands adventure map showing six worlds and the four opening missions](docs/islands.jpg)
+![Cloud trail with numbered levels and a world selector](docs/islands.jpg)
 
 **Game of Clouds** is a browser game for beginners. Start with something familiar, like a line of hungry customers. Switch to **X-ray view** to see the chefs become servers and pizza orders become incoming requests. Try a different decision and watch what happens to the queue and your bill.
 
@@ -25,7 +25,9 @@
 
 1. Open [index.html](./index.html) on GitHub and select **Download raw file**.
 2. Open the downloaded file in your browser.
-3. Choose **Start playing** for the guided route, or tap any island to explore.
+3. Tap the orange **Level 1** marker. Match the pairs and solve the final challenge to unlock the next level.
+
+Use **My level** to return to the first unfinished mission. Green levels are open for replay. On a phone, use the bottom bar to switch between the map, play, experiments, labs, arcade and review. Practice modes stay open at every level.
 
 The artwork, lessons and game logic are in one HTML file. No installation, account, API key or cloud subscription is required. Progress is saved in the current browser when local storage is available. It won't automatically follow you to another device or from the downloaded file to a hosted site.
 
@@ -65,9 +67,9 @@ Zone A goes offline in round four. Keep every job, clear the backlog and stay wi
 
 ## Practice your way
 
-- **Experiment hall** — Try different decisions and switch between everyday language and technical terms.
+- **Explore** — Try different decisions and switch between everyday language and technical terms.
 - **Labs** — Earn badges for eight simulations, from choosing a region to building an event-driven pipeline.
-- **Revision** — Search the cards, practise unsolved terms, retry missed questions or solve number puzzles with fresh values.
+- **Review** — Search the cards, practise unsolved terms, retry missed questions or solve number puzzles with fresh values.
 
 > The game uses illustrative prices and simplified scenarios. Lab actions run locally and never provision real cloud resources.
 
